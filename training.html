@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Training Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h1 class="logo"><i class="fas fa-graduation-cap"></i> Training</h1>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="#dashboard" class="nav-item active"><i class="fas fa-home"></i> Dashboard</a>
+            <a href="#courses" class="nav-item"><i class="fas fa-book"></i> Courses</a>
+            <a href="#assignments" class="nav-item"><i class="fas fa-tasks"></i> Assignments</a>
+            <a href="#profile" class="nav-item"><i class="fas fa-user"></i> Profile</a>
+        </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="main-content">
+
+        <!-- Top Navbar -->
+        <header class="top-navbar">
+            <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+            <div class="navbar-right">
+                <span class="welcome-text">Welcome, Akash R</span>
+            </div>
+        </header>
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+            <h2 class="section-title">Quick Stats</h2>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-check"></i></div>
+                    <div>
+                        <h3>24</h3>
+                        <p>Modules</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-clock"></i></div>
+                    <div>
+                        <h3>3</h3>
+                        <p>Pending</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-stopwatch"></i></div>
+                    <div>
+                        <h3>156</h3>
+                        <p>Hours</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses -->
+        <section id="courses">
+            <h2 class="section-title">Courses</h2>
+
+            <div class="courses-grid">
+
+                <div class="course-card">
+                    <div class="course-image" style="background:#ff7a18;"></div>
+                    <div class="course-info">
+                        <h3>HTML</h3>
+                        <p>Learn basics of web</p>
+                        <a href="https://www.w3schools.com/html/" target="_blank">
+                            <button class="cta-button">Start</button>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image" style="background:#4facfe;"></div>
+                    <div class="course-info">
+                        <h3>CSS</h3>
+                        <p>Design UI</p>
+                        <a href="https://www.w3schools.com/css/" target="_blank">
+                            <button class="cta-button">Start</button>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image" style="background:#f7971e;"></div>
+                    <div class="course-info">
+                        <h3>JavaScript</h3>
+                        <p>Interactive apps</p>
+                        <a href="https://www.w3schools.com/js/" target="_blank">
+                            <button class="cta-button">Start</button>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image" style="background:#61dafb;"></div>
+                    <div class="course-info">
+                        <h3>React</h3>
+                        <p>Modern frontend</p>
+                        <a href="https://www.w3schools.com/react/" target="_blank">
+                            <button class="cta-button">Start</button>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image" style="background:#56ab2f;"></div>
+                    <div class="course-info">
+                        <h3>Node.js</h3>
+                        <p>Backend APIs</p>
+                        <a href="https://www.w3schools.com/nodejs/" target="_blank">
+                            <button class="cta-button">Start</button>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Assignments -->
+        <section id="assignments">
+            <h2 class="section-title">Assignments</h2>
+
+            <div class="assignment-item">
+                <span>Portfolio Website</span>
+                <span class="status pending">Pending</span>
+            </div>
+
+            <div class="assignment-item">
+                <span>Flexbox Task</span>
+                <span class="status pending">Pending</span>
+            </div>
+
+            <div class="assignment-item completed">
+                <span>HTML Quiz</span>
+                <span class="status completed">Done</span>
+            </div>
+        </section>
+
+        <!-- Profile -->
+        <section id="profile">
+            <h2 class="section-title">Profile</h2>
+
+            <div class="profile-card">
+                <img src="ak.jpeg" class="profile-img" alt="Profile Picture">
+                <p>Trainee Developer</p>
+                <p><b>Email:</b> akashravichandran210@gmail.com</p>
+                <p><b>Phone:</b> +91 9566560336</p>
+
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <span>72%</span>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script>
+const links = document.querySelectorAll('.nav-item');
+
+links.forEach(link => {
+    link.addEventListener('click', () => {
+        links.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+    });
+});
+</script>
+
+</body>
+</html>
